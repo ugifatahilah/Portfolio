@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#typing::after {
+  content: " ";
+  margin-left: 3px;
+  animation: blink .8s infinite;
+}
+
+.theme-toggle {
+  position: fixed;
+  right: 68px;
+  top: 28px;
+  z-index: 999;
+
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+
+  border: 1px solid rgba(255, 255, 255, .14);
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  cursor: pointer;
+  transition: .35s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, .14);
+}
+
+.theme-icon {
+  font-size: 20px;
+}
+
+:root {
+  --bg: #0b0b0b;
+  --text: #f5f5f5;
+  --hero-glow: rgba(255, 255, 255, .18);
+}
+
+body.light-theme {
+  --bg: #f4f1ea;
+  --text: #111;
+  --hero-glow: rgba(0, 0, 0, 0.486);
+}
+
+body.light-theme .hero,
+body.light-theme .story,
+body.light-theme .works,
+body.light-theme .experience,
+body.light-theme .contact {
+  background: #f4f1ea;
+  color: #111;
+}
+
+@media (max-width: 768px) {
+
+  /* 1. Theme toggle jangan tabrakan navbar */
+  .theme-toggle {
+    right: 18px;
+    top: 98px;
+    width: 42px;
+    height: 42px;
+  }
+
+  /* 2. Navbar lebih stabil pas sticky */
+  .navbar {
+    top: 14px;
+    z-index: 998;
+    box-shadow: 0 14px 40px rgba(15, 14, 14, 0.28);
+  }
+
+  .navbar.scrolled {
+    box-shadow: 0 16px 45px rgba(34, 34, 34, 0.32);
+  }
+
+  /* 3. Matikan hover effect di mobile */
+  .story-item:hover h3,
+  .work-item:hover .work-info h3,
+  .experience-item:hover h3 {
+    transform: none;
+  }
+
+  .story-item:hover span,
+  .story-item:hover p,
+  .experience-item:hover .experience-year,
+  .experience-item:hover p {
+    color: inherit;
+  }
+
+  /* 4. Work list tetap aman animasinya di mobile */
+  .work-item {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .work-preview {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* 5. Sosmed tetap sejajar */
+  .contact-links {
+    display: inline;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .contact-links a {
+    width: auto;
+    padding: 13px 18px;
+    font-size: 14px;
+  }
+}

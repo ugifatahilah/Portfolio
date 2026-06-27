@@ -1,0 +1,92 @@
+.experience {
+  padding: 150px 0;
+  background: #0b0b0b;
+  color: #fff;
+}
+
+.experience-container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+.experience-header {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 70px;
+  margin-bottom: 90px;
+}
+
+.experience-header h2 {
+  font-size: clamp(42px, 7vw, 90px);
+  line-height: 1;
+  font-style: italic;
+}
+
+.experience-header p {
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1.9;
+  max-width: 620px;
+}
+
+.experience-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 0.8fr 1.4fr;
+  gap: 60px;
+
+  padding: 45px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+
+  transition: 0.35s ease;
+}
+
+.experience-year {
+  color: #777;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.experience-item h3 {
+  font-size: clamp(28px, 4vw, 52px);
+  line-height: 1.1;
+  margin-bottom: 18px;
+  transition: 0.35s ease;
+}
+
+.experience-item p {
+  color: #999;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+.experience-item:hover h3 {
+  transform: translateX(12px);
+}
+
+.experience-item:hover .experience-year,
+.experience-item:hover p {
+  color: #d0d0d0;
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 100px 0;
+  }
+
+  .experience-header {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-bottom: 55px;
+  }
+
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 38px 0;
+  }
+}

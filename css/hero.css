@@ -1,0 +1,85 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 55%;
+  height: 70%;
+  border-radius: 50%;
+  background: radial-gradient(circle,
+      var(--hero-glow),
+      transparent 65%);
+  filter: blur(40px);
+  pointer-events: none;
+  z-index: 1;
+
+  transform: translate(var(--move-x, 0), var(--move-y, 0));
+  transition: transform .2s ease-out;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-small {
+  font-size: 18px;
+  color: #aaa;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 8vw, 110px);
+  line-height: 1;
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-style: italic;
+  color: red;
+}
+
+.hero-desc {
+  max-width: 580px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #aaa;
+  margin-bottom: 35px;
+}
+
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 28ch;
+  }
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 0 7%;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+  }
+
+}

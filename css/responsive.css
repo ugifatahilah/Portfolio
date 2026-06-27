@@ -1,0 +1,163 @@
+.navbar a.active {
+  color: var(--text);
+  background: rgba(255, 255, 255, .12);
+}
+
+body.light-theme .navbar.scrolled {
+  background: rgba(255, 255, 255, .72);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .12);
+}
+
+body.light-theme .navbar a.active {
+  color: #111;
+  background: rgba(0, 0, 0, .08);
+}
+
+/* LIGHT THEME */
+
+body.light-theme .theme-toggle {
+  background: rgba(0, 0, 0, 0.06);
+  color: #111;
+  border-color: rgba(0, 0, 0, 0.14);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+body.light-theme .navbar {
+  border-radius: 19px;
+}
+
+body.light-theme .navbar a {
+  color: rgba(0, 0, 0, 0.65);
+}
+
+body.light-theme .navbar a:hover {
+  color: #111;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+/* Semua paragraph umum */
+body.light-theme p {
+  color: #555;
+}
+
+/* Paragraph  */
+body.light-theme .hero-desc,
+body.light-theme .story-header p,
+body.light-theme .story-item p,
+body.light-theme .works-header p,
+body.light-theme .work-info p,
+body.light-theme .work-link,
+body.light-theme .experience-header p,
+body.light-theme .experience-item p,
+body.light-theme .contact-content p {
+  color: #555;
+}
+
+/* Text kecil */
+body.light-theme .section-tag,
+body.light-theme .story-item span,
+body.light-theme .work-number,
+body.light-theme .work-meta,
+body.light-theme .experience-year {
+  color: #777;
+}
+
+/* Heading */
+body.light-theme h1 span {
+  color: red
+}
+
+body.light-theme h1,
+body.light-theme h2,
+body.light-theme h3 {
+  color: #111;
+}
+
+body.light-theme .story-item:hover h3 {
+  transform: translateX(12px);
+  color: #777;
+}
+
+/* Link */
+body.light-theme a {
+  color: #111;
+}
+
+body.light-theme .story-list,
+body.light-theme .works-list,
+body.light-theme .contact-content,
+body.light-theme .experience-list {
+
+  border-color: #d9d5cf;
+
+}
+
+body.light-theme .story-item,
+body.light-theme .work-item,
+body.light-theme .experience-item {
+
+  border-color: #d9d5cf;
+
+}
+
+:root {
+  --line: rgba(255, 255, 255, .14);
+  --muted: #9a9a9a;
+}
+
+body.light-theme {
+  --line: rgba(0, 0, 0, .10);
+  --muted: #555;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .88);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: .35s ease;
+  z-index: 9999;
+  backdrop-filter: blur(10px);
+}
+
+.lightbox.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox img {
+  width: min(92%, 1200px);
+  max-height: 90vh;
+  border-radius: 18px;
+  transform: scale(.95);
+  transition: .35s ease;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
+}
+
+.lightbox.show img {
+  transform: scale(1);
+}
+
+.lightbox-close {
+  position: relative;
+  top: 30px;
+  right: 40px;
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .08);
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.lightbox-close:hover {
+  background: rgba(255, 255, 255, .18);
+  transform: rotate(90deg);
+}
